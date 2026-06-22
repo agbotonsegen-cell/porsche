@@ -1,0 +1,37 @@
+li{
+    border: 1px solid;
+    text-align: center;
+    margin-bottom: 8px;
+    border-radius: 7px;
+    background-color: rgb(76, 28, 60);
+    width: 150px;
+}
+a{
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+    flex-direction: ;
+}
+ul{
+    list-style: none;
+}
+h1{
+    text-decoration: underline;
+    text-align:center ;
+}
+section, ul{
+    width: 230px;
+    color: brown;
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+select{
+    color: rgb(126, 117, 134);
+    background: none;
+    -webkit-background-clip: content-box;
+}
+frame{
+    color: blueviolet;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Footer fixe</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      /* On s'assure que le corps prend toute la hauteur de l'écran */
+      min-height: 100vh; 
+      position: relative;
+      padding-bottom: 80px; /* Espace en bas pour éviter que le contenu ne passe sous le footer */
+      font-family: Arial, sans-serif;
+    }
+
+    .footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background-color: #f1f1f1; /* Couleur de fond grise */
+      text-align: center;
+      padding: 15px 0;
+      box-shadow: 0 -2px 5px rgba(0,0,0,0.1); /* Ombre légère au-dessus du footer */
+      z-index: 1000; /* S'assure que le footer passe au-dessus du reste du contenu */
+    }
+
+    .footer p {
+      margin: 5px 0;
+    }
+
+    .footer a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="footer">
+    <p class="titre">Comment nous contacter ?</p>
+    <a href="tel:+2290157737884">Appelez ce numéro</a>
+    <p class="tel">+229 01 57 73 78 84</p>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+/* Styles Généraux et Typographie */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #2c3e50;
+    margin-top: 0;
+    padding: 40px 20px;
+}
+
+.cv-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+}
+
+/* En-tête (Header) */
+header {
+    text-align: center;
+    border-bottom: 2px solid #34495e;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 5px 0;
+    color: #1a252f;
+}
+
+header .subtitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: #34495e;
+    margin: 0 0 15px 0;
+}
+
+header .contact-info {
+    font-size: 14px;
+    color: #7f8c8d;
+}
+
+header .contact-info span {
+    margin: 0 10px;
+}
+
+/* Sections */
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 18px;
+    color: #1a252f;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-left: 4px solid #34495e;
+    padding-left: 10px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+}
+
+/* Expériences et Formations */
+.job, .education {
+    margin-bottom: 20px;
+}
+
+.job-title, .edu-title {
+    font-weight: bold;
+    color: #2c3e50;
+    display: flex;
+    justify-content: space-between;
+}
+
+.job-title span.date, .edu-title span.date {
+    font-weight: normal;
+    font-style: italic;
+    color: #7f8c8d;
+}
+
+.company, .school {
+    font-style: italic;
+    color: #34495e;
+    margin-bottom: 8px;
+}
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Compétences */
+.skills-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.skills-list li {
+    margin-bottom: 10px;
+}
+
+.skills-list strong {
+    color: #34495e;
+}
+
+/* Liens */
+a {
+    color: #34495e;
+    text-decoration: none;
+    border-bottom: 1px dashed #34495e;
+}
+
+a:hover {
+    color: #1a252f;
+    border-bottom-style: solid;
+}
+
+/* Responsive - pour téléphones */
+@media (max-width: 600px) {
+    body { padding: 10px; }
+    .cv-container { padding: 20px; }
+    .job-title, .edu-title { flex-direction: column; }
+    header .contact-info span { display: block; margin: 5px 0; }
+}

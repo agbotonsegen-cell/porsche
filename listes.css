@@ -1,0 +1,15 @@
+ul /* Ma liste aura des puces en forme de dossiers */ 
+{ 
+list-style-image: url("dossier.png"); 
+} 
+ 
+/* Juste pour améliorer la présentation : */ 
+a 
+{ 
+color: blue; 
+text-decoration: none; 
+} 
+a:hover 
+{ 
+text-decoration: underline; 
+} 
